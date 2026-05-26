@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(gradle --version)",
+      "Bash(brew list *)",
+      "Bash(cp /Users/henry.bai/dev/createsend-java/createsend-openapi-v3.4.yaml /Users/henry.bai/dev/campaignmonitor-java-sdk-from-openapi-wrapper/createsend-openapi-v3.4.yaml)",
+      "Bash(mkdir -p /Users/henry.bai/dev/campaignmonitor-java-sdk-from-openapi-wrapper/gradle /Users/henry.bai/dev/campaignmonitor-java-sdk-from-openapi-wrapper/.github/workflows /Users/henry.bai/dev/campaignmonitor-java-sdk-from-openapi-wrapper/src/main/java/com/meetmarigold/createsend/auth /Users/henry.bai/dev/campaignmonitor-java-sdk-from-openapi-wrapper/src/main/java/com/meetmarigold/createsend/exception /Users/henry.bai/dev/campaignmonitor-java-sdk-from-openapi-wrapper/src/test/java/com/meetmarigold/createsend/auth)",
+      "Bash(gradle wrapper *)",
+      "Bash(./gradlew openApiGenerate)",
+      "Bash(./gradlew compileJava)",
+      "Bash(grep -n \"\\\\\"true\\\\\"\\\\|: true$\\\\|^          true:\" /Users/henry.bai/dev/campaignmonitor-java-sdk-from-openapi-wrapper/createsend-openapi-v3.4.yaml)",
+      "Bash(python3 *)",
+      "Bash(awk '/^    SocialUrl:/{found=1} found{print NR\": \"$0} found && /^    [A-Z]/ && NR>955{exit}' /Users/henry.bai/dev/campaignmonitor-java-sdk-from-openapi-wrapper/createsend-openapi-v3.4.yaml)",
+      "Bash(./gradlew test *)",
+      "Bash(./gradlew build *)",
+      "Bash(./gradlew sourcesJar --stacktrace)",
+      "Bash(./gradlew sourcesJar --info)",
+      "Bash(./gradlew sourcesJar *)",
+      "Bash(./gradlew javadoc *)"
+    ]
+  }
+}
